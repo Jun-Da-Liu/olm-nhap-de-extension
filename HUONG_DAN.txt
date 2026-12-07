@@ -1,0 +1,52 @@
+OLM NHẬP ĐỀ ĐỘC LẬP 0.4.0
+
+CÀI ĐẶT
+1. Giải nén gói ZIP và giữ thư mục đã giải nén ở vị trí cố định.
+2. Mở trang quản lý tiện ích của trình duyệt:
+   Chrome: chrome://extensions
+   Edge: edge://extensions
+   Brave: brave://extensions
+   Cốc Cốc: coccoc://extensions
+3. Bật Chế độ dành cho nhà phát triển. Chọn Tải tiện ích đã giải nén
+   (Load unpacked) và trỏ vào thư mục extension có tệp manifest.json.
+4. Nếu đang bật bản OLM Nhập đề cũ, có thể tắt bản cũ để dễ chọn đúng
+   biểu tượng. Tải lại tab OLM sau khi cài.
+
+NHẬP ĐỀ TRÊN OLM
+1. Đăng nhập OLM, mở trang Quản lý của một học liệu nháp.
+   Với nhóm Form hàng loạt, chuyển sang giao diện mới của OLM
+   bằng nút Thử phiên bản mới, rồi mở thẻ Học liệu này.
+2. Tại tab đó, mở tiện ích và chọn Chọn đề Word. Thư mục mau-de
+   có một mẫu 21 dạng và một đề Toán lớp 4 gồm 50 câu/nhóm.
+3. Xem số lượng theo từng cách nhập, chọn câu để xem chi tiết và sửa
+   tệp nguồn nếu có lỗi. Tiện ích tự lấy học liệu đích từ tab hiện tại.
+4. Bấm Nạp Word vào OLM. Khi OLM hiển thị danh sách xem trước, rà soát
+   nội dung, loại câu và đáp án rồi bấm Lưu bộ câu hỏi. Có thể dùng nút
+   Tải Word và chọn tệp đó trong OLM nếu cần nạp thủ công.
+5. Khi hộp Word đã đóng, mở lại tiện ích và bấm Nhập tất cả câu Form.
+   Thao tác này lưu câu vào học liệu nháp. Kiểm tra nội dung đề và bấm
+   Lưu thay đổi nếu OLM yêu cầu. Có thể dừng sau khi xử lý câu hiện tại.
+6. Với nhóm Hướng dẫn, chọn từng câu rồi bấm Mở phần hướng dẫn để
+   hoàn thiện trên OLM. Nhóm này gồm menu sổ xuống mở rộng, gạch dưới
+   chọn từ đúng, tìm lỗi sai và danh sách câu hỏi.
+
+SOẠN TỆP NGUỒN
+Mỗi câu bắt đầu bằng Câu n. [MA_DANG]. Khai báo phương án và đáp án
+trên các dòng riêng. Các dòng bắt đầu bằng // là chú thích.
+
+  Câu 1. [TRAC_NGHIEM] 7 × 8 bằng bao nhiêu?
+  A. 54
+  B. 56
+  Đáp án: B
+
+  Câu 2. [NOI_CHEO] Nối phép tính với kết quả.
+  Cặp: 7 × 8 => 56
+  Cặp: 9 × 6 => 54
+
+Dùng mẫu 21 dạng để xem cú pháp từng loại. Gõ số câu trực tiếp, dùng
+văn bản thông thường và ký hiệu Toán Unicode. Tiện ích báo lỗi nếu tệp
+có bảng, hình hoặc công thức Word cần xử lý riêng.
+
+Tiện ích xử lý tệp ngay trong trình duyệt. Khi bạn bấm Nạp Word vào OLM,
+OLM nhận tệp Word đã chuyển đổi. Tiện ích dùng phiên đăng nhập hiện có
+và thao tác trên bản nháp. Giáo viên tự kiểm tra, xuất bản và giao bài.

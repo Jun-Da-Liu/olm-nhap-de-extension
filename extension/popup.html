@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>OLM Nhập đề độc lập</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header><h1>OLM Nhập đề</h1><p>Nhập câu hỏi vào học liệu nháp</p></header>
+  <main>
+    <div class="buttons">
+      <button id="choose" type="button">Chọn đề Word</button>
+      <input id="file" type="file" accept=".docx,.txt,.olmjob" hidden>
+    </div>
+    <p class="note">Dùng đề .docx hoặc .txt có mã dạng câu. Bạn cũng có thể mở gói .olmjob đã tạo trước đây.</p>
+    <p id="message" role="status">Mở trang quản lý học liệu nháp rồi chọn đề Word.</p>
+    <section id="wordCheck" hidden>
+      <h2>Kiểm thử Word</h2>
+      <p id="wordCheckStatus" class="note" role="status"></p>
+    </section>
+    <section id="job" hidden>
+      <p id="sourceName"></p>
+      <p id="target"></p>
+      <div class="buttons">
+        <button id="word">Nạp Word vào OLM</button>
+        <button id="wordDl" class="secondary">Tải Word</button>
+      </div>
+      <p id="wordHelp" class="note">Kiểm tra nội dung và đáp án trong bản xem trước rồi bấm Lưu bộ câu hỏi trên OLM.</p>
+      <div id="batch" hidden>
+        <div class="buttons">
+          <button id="batchStart">Nhập tất cả câu Form</button>
+          <button id="batchStop" class="secondary" hidden>Dừng sau câu hiện tại</button>
+        </div>
+        <p class="note">Các câu Form được lưu vào bản nháp và thêm vào nội dung đề. Kiểm tra bố cục rồi bấm Lưu thay đổi nếu OLM yêu cầu.</p>
+        <p class="note" id="batchStatus" role="status" hidden></p>
+      </div>
+      <div id="list" aria-label="Danh sách câu hỏi"></div>
+      <h2><label for="question">Chi tiết câu</label></h2>
+      <select id="question"></select>
+      <div id="detail"></div>
+      <div class="buttons">
+        <button id="fill">Mở và điền Form</button>
+        <button id="done" class="secondary">Đánh dấu đã kiểm tra</button>
+      </div>
+      <p id="fillHelp" class="note"></p>
+    </section>
+  </main>
+  <script src="zip.js"></script>
+  <script src="word-source.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

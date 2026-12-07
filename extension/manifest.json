@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "OLM Nhập đề độc lập",
+  "version": "0.4.0",
+  "description": "Mở đề Word và hỗ trợ nhập 21 dạng câu hỏi vào học liệu nháp OLM ngay trong trình duyệt.",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://olm.vn/*"],
+  "icons": {
+    "128": "icon/avatar-chan-dung-128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "OLM Nhập đề độc lập"
+  },
+  "content_scripts": [{
+    "matches": ["https://olm.vn/chu-de/*/quan-ly*"],
+    "js": ["content.js", "batch.js", "word-status.js"],
+    "run_at": "document_idle"
+  }]
+}
