@@ -27,3 +27,7 @@ Tiện ích làm việc trên học liệu nháp. Giáo viên xem trước nội
 - [Đề Toán lớp 4 gồm 50 câu](mau-de/De_Toan_Lop_4_50_Cau_21_Dang_OLM.docx)
 
 Tệp [manifest.json](extension/manifest.json) khai báo Manifest V3. Phần đọc và chuyển đổi đề dùng JavaScript trong [word-source.js](extension/word-source.js). Các thao tác trên trang quản lý OLM nằm trong [content.js](extension/content.js) và [batch.js](extension/batch.js).
+
+## Người duy trì
+
+[Lưu Tuấn Đạt (Jun-Da-Liu)](https://github.com/Jun-Da-Liu)
