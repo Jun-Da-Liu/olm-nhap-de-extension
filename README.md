@@ -22,7 +22,8 @@ Tiện ích làm việc trên học liệu nháp. Giáo viên xem trước nội
 
 ## Hướng dẫn và đề mẫu
 
-- Mở [Huong_Dan/index.html](Huong_Dan/index.html) từ thư mục đã tải về để xem hướng dẫn dành cho giáo viên và lập trình viên.
+- [Hướng dẫn ngắn gọn (.txt)](Huong_Dan/Huong_dan_ngan_gon.txt) dành cho người muốn cài và nhập đề nhanh.
+- Mở [Hướng dẫn chi tiết (.html)](Huong_Dan/Huong_dan_chi_tiet.html) từ thư mục đã tải về để xem hình minh họa, ví dụ Word và tài liệu cho lập trình viên.
 - [Mẫu Word đủ 21 dạng](mau-de/Mau_21_dang.docx)
 - [Đề Toán lớp 4 gồm 50 câu](mau-de/De_Toan_Lop_4_50_Cau_21_Dang_OLM.docx)
 
